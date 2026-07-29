@@ -1,0 +1,4 @@
+sample	cx_report
+WT	methylation/WT/REPLACE_WITH_WT_CX_report.txt.gz
+M23	methylation/M23/REPLACE_WITH_M23_CX_report.txt.gz
+M25	methylation/M25/REPLACE_WITH_M25_CX_report.txt.gz

@@ -1,0 +1,39 @@
+name: pt_dnmt5_methylome
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - fastqc
+  - multiqc
+  - trim-galore
+  - bismark
+  - bowtie2
+  - samtools
+  - sra-tools
+  - entrez-direct
+  - pigz
+  - bedtools
+  - seqkit
+  - wget
+  - curl
+  - gawk
+  - coreutils
+  - zip
+  - r-base
+  - r-data.table
+  - r-dplyr
+  - r-readr
+  - r-ggplot2
+  - r-pheatmap
+  - r-venndiagram
+  - r-upsetr
+  - bioconductor-dmrcaller
+  - bioconductor-genomicranges
+  - bioconductor-iranges
+  - bioconductor-rtracklayer
+  - bioconductor-genomation
+  - bioconductor-complexheatmap
+  - bioconductor-topgo
+  - bioconductor-biostrings
+  - bioconductor-biocparallel
+  - bioconductor-clusterprofiler
